@@ -56,3 +56,4 @@ This generates a ready-to-serve static bundle in the `dist/` directory.
 3. GitHub Actions will auto-build and serve the website for viewers at:
    `https://YOUR_USERNAME.github.io/lifeflow-website/`
 "# LifeFlowWebsite" 
+"# LifeFlow-Website" 
